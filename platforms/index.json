@@ -118,7 +118,7 @@
       "platformName": "Atomiswave",
       "platformShortname": "atomiswave",
       "platformUniqueId": "atomiswave",
-      "revisionNumber": 11
+      "revisionNumber": 12
     },
     {
       "filename": "BBCMicro.json",
@@ -251,7 +251,7 @@
       "platformName": "Flash Player",
       "platformShortname": "flash",
       "platformUniqueId": "flash",
-      "revisionNumber": 3
+      "revisionNumber": 4
     },
     {
       "filename": "FlashbackGameEngine.json",
@@ -321,7 +321,7 @@
       "platformName": "Microsoft - Xbox",
       "platformShortname": "xbox",
       "platformUniqueId": "xbox",
-      "revisionNumber": 6
+      "revisionNumber": 7
     },
     {
       "filename": "MicrosoftXbox360.json",
@@ -496,7 +496,7 @@
       "platformName": "Nintendo Switch",
       "platformShortname": "switch",
       "platformUniqueId": "switch",
-      "revisionNumber": 29
+      "revisionNumber": 31
     },
     {
       "filename": "NintendoVirtualBoy.json",
@@ -608,7 +608,7 @@
       "platformName": "Sega Dreamcast",
       "platformShortname": "dreamcast",
       "platformUniqueId": "dreamcast",
-      "revisionNumber": 13
+      "revisionNumber": 14
     },
     {
       "filename": "SegaGameGear.json",
@@ -650,7 +650,7 @@
       "platformName": "Sega Naomi",
       "platformShortname": "naomi",
       "platformUniqueId": "naomi",
-      "revisionNumber": 13
+      "revisionNumber": 14
     },
     {
       "filename": "SegaPico.json",
