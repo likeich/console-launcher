@@ -62,12 +62,12 @@
     "package_name": "org.ppsspp.ppsspp",
     "display_name": "PPSSPP (PSP)",
     "publisher": "Henrik Rydgård",
-    "latest_version_name": "1.20.4",
-    "published_at": "2026-05-16T12:35:08Z",
+    "latest_version_name": "2.0",
+    "published_at": "2026-12-09T13:58:58Z",
     "sources": [
       {
         "type": "direct",
-        "download_url": "https://www.ppsspp.org/files/1_20_4/ppsspp.apk"
+        "download_url": "https://www.ppsspp.org/files/2_0/ppsspp.apk"
       },
       {
         "type": "play_store",
@@ -112,14 +112,14 @@
     "package_name": "com.winlator",
     "display_name": "Winlator (Windows x86)",
     "publisher": "brunodev85",
-    "latest_version_name": "11.2.0",
-    "published_at": "2026-08-19T11:06:47Z",
+    "latest_version_name": "11.3.0",
+    "published_at": "2026-12-10T20:05:40Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "brunodev85/winlator",
         "asset_regex": "(?i)winlator.*\\.apk",
-        "download_url": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk"
+        "download_url": "https://github.com/brunodev85/winlator/releases/download/v11.3.0/Winlator_11.3.apk"
       }
     ]
   },
@@ -128,14 +128,14 @@
     "package_name": "app.gamenative",
     "display_name": "GameNative (Windows/Steam)",
     "publisher": "utkarshdalal",
-    "latest_version_name": "1.2.1",
-    "published_at": "2026-09-13T13:36:34Z",
+    "latest_version_name": "1.4.2",
+    "published_at": "2026-12-07T12:46:59Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "utkarshdalal/GameNative",
         "asset_regex": "(?i)gamenative.*\\.apk",
-        "download_url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.1/gamenative-v1.2.1-legacy-xr.apk",
+        "download_url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.4.2/gamenative-v1.4.2-legacy-xr.apk",
         "abi": "arm64-v8a"
       }
     ]
@@ -161,14 +161,14 @@
     "package_name": "io.github.lime3ds.android",
     "display_name": "Azahar (Nintendo 3DS)",
     "publisher": "azahar-emu",
-    "latest_version_name": "2126.2",
-    "published_at": "2026-10-08T23:12:19Z",
+    "latest_version_name": "2127.1",
+    "published_at": "2026-11-29T21:38:39Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "azahar-emu/azahar",
         "asset_regex": "(?i)azahar-android-vanilla.*\\.apk",
-        "download_url": "https://github.com/azahar-emu/azahar/releases/download/2126.2/azahar-android-vanilla-2126.2.apk"
+        "download_url": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-android-vanilla-2127.1.apk"
       },
       {
         "type": "play_store",
@@ -197,16 +197,7 @@
     "package_name": "io.github.mandarine3ds.mandarine",
     "display_name": "Mandarine (Nintendo 3DS)",
     "publisher": "mandarine3ds",
-    "latest_version_name": "r1.3.0",
-    "published_at": "2026-04-15T15:38:08Z",
-    "sources": [
-      {
-        "type": "github_release",
-        "repo": "ptyfyre/mandarine-neo",
-        "asset_regex": "(?i)mandarine.*\\.apk",
-        "download_url": "https://github.com/ptyfyre/mandarine-neo/releases/download/r1.3.0/mandarine-android-universal-20260415-3f023d0.apk"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "dolphin",
@@ -441,16 +432,7 @@
     "package_name": "org.citron.citron_emu",
     "display_name": "Citron (Nintendo Switch)",
     "publisher": "citron-neo",
-    "latest_version_name": "2026-04-27",
-    "published_at": "2026-04-27T13:57:23Z",
-    "sources": [
-      {
-        "type": "github_release",
-        "repo": "citron-neo/emulator",
-        "asset_regex": "(?i)app-mainline.*\\.apk",
-        "download_url": "https://github.com/citron-neo/emulator/releases/download/2026-04-27/app-mainline-release.apk"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "eka2l1",
@@ -675,14 +657,14 @@
     "package_name": "aenu.aps3e",
     "display_name": "aPS3e (PlayStation 3)",
     "publisher": "aenu",
-    "latest_version_name": "2.43",
-    "published_at": "2026-10-05T09:08:05Z",
+    "latest_version_name": "2.44",
+    "published_at": "2026-12-08T19:21:50Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "aenu1/aps3e",
         "asset_regex": "(?i)^[0-9][0-9.]*\\.apk$",
-        "download_url": "https://github.com/aenu1/aps3e/releases/download/2.43/2.43.apk",
+        "download_url": "https://github.com/aenu1/aps3e/releases/download/2.44/2.44.apk",
         "abi": "arm64-v8a"
       },
       {
@@ -748,14 +730,14 @@
     "package_name": "io.github.azaharplus.android",
     "display_name": "AzaharPlus (Nintendo 3DS)",
     "publisher": "AzaharPlus",
-    "latest_version_name": "AZAHAR_PLUS_2126_2_A",
-    "published_at": "2026-10-09T10:12:07Z",
+    "latest_version_name": "AZAHAR_PLUS_2127_1_A",
+    "published_at": "2026-12-04T07:47:02Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "AzaharPlus/AzaharPlus",
         "asset_regex": "(?i)azaharplus.*coexist.*\\.apk",
-        "download_url": "https://github.com/AzaharPlus/AzaharPlus/releases/download/AZAHAR_PLUS_2126_2_A/azaharplus-2126.2-A-android_coexists_with_azahar.apk"
+        "download_url": "https://github.com/AzaharPlus/AzaharPlus/releases/download/AZAHAR_PLUS_2127_1_A/azaharplus-2127.1-A-android_coexists_with_azahar.apk"
       }
     ]
   },
@@ -784,14 +766,14 @@
     "package_name": "ru.playsoftware.j2meloader",
     "display_name": "J2ME-Loader (J2ME)",
     "publisher": "nikita36078",
-    "latest_version_name": "1.8.2",
-    "published_at": "2024-08-07T20:34:17Z",
+    "latest_version_name": "1.9.1",
+    "published_at": "2026-11-29T16:27:02Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "nikita36078/J2ME-Loader",
         "asset_regex": "(?i)j2me.loader.*open-release\\.apk",
-        "download_url": "https://github.com/nikita36078/J2ME-Loader/releases/download/1.8.2/J2ME_Loader-1.8.2-open-release.apk"
+        "download_url": "https://github.com/nikita36078/J2ME-Loader/releases/download/1.9.1/J2ME_Loader-1.9.1-open-release.apk"
       },
       {
         "type": "play_store",
