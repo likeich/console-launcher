@@ -1,6 +1,6 @@
 {
   "databaseVersion": 14,
-  "revisionNumber": 29,
+  "revisionNumber": 31,
   "platform": {
     "name": "Nintendo Switch",
     "uniqueId": "switch",
@@ -85,7 +85,7 @@
       "name": "switch - eden (Nightly New)",
       "uniqueId": "switch.dev.eden.eden_emulator.nightly",
       "description": "Supported extensions: nro, nso, nca, xci, nsp.",
-      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$",
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp|nsz|xcz)$",
       "amStartArguments": "-n dev.eden.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n -a android.nfc.action.TECH_DISCOVERED\n -d {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": false,
@@ -227,6 +227,16 @@
       "description": "Supported extensions: nro, nso, nca, xci, nsp.",
       "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$",
       "amStartArguments": "-n dev.legacy.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n -a android.nfc.action.TECH_DISCOVERED\n -d {file.uri}",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "extra": ""
+    },
+    {
+      "name": "switch - Peanuts Native",
+      "uniqueId": "switch.dev.nxnative.android.peanuts",
+      "description": "Supported extensions: nup.",
+      "acceptedFilenameRegex": "^(.*)\\.(?:nup)$",
+      "amStartArguments": "-n dev.nxnative.android.peanuts/.Launch\n -a android.intent.action.VIEW\n -d {file.uri}",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": false,
       "extra": ""
