@@ -118,7 +118,7 @@
       "platformName": "Atomiswave",
       "platformShortname": "atomiswave",
       "platformUniqueId": "atomiswave",
-      "revisionNumber": 11
+      "revisionNumber": 12
     },
     {
       "filename": "BBCMicro.json",
@@ -251,7 +251,7 @@
       "platformName": "Flash Player",
       "platformShortname": "flash",
       "platformUniqueId": "flash",
-      "revisionNumber": 3
+      "revisionNumber": 4
     },
     {
       "filename": "FlashbackGameEngine.json",
@@ -321,14 +321,14 @@
       "platformName": "Microsoft - Xbox",
       "platformShortname": "xbox",
       "platformUniqueId": "xbox",
-      "revisionNumber": 6
+      "revisionNumber": 8
     },
     {
       "filename": "MicrosoftXbox360.json",
       "platformName": "Microsoft - Xbox 360",
       "platformShortname": "xbox360",
       "platformUniqueId": "xbox360",
-      "revisionNumber": 10
+      "revisionNumber": 11
     },
     {
       "filename": "Moonlight.json",
@@ -398,14 +398,14 @@
       "platformName": "Nintendo 3DS",
       "platformShortname": "3ds",
       "platformUniqueId": "3ds",
-      "revisionNumber": 37
+      "revisionNumber": 38
     },
     {
       "filename": "Nintendo64.json",
       "platformName": "Nintendo 64",
       "platformShortname": "n64",
       "platformUniqueId": "n64",
-      "revisionNumber": 19
+      "revisionNumber": 20
     },
     {
       "filename": "NintendoDS.json",
@@ -461,7 +461,7 @@
       "platformName": "Nintendo - GameCube",
       "platformShortname": "gc",
       "platformUniqueId": "gc",
-      "revisionNumber": 21
+      "revisionNumber": 23
     },
     {
       "filename": "NintendoPokemonMini.json",
@@ -496,7 +496,7 @@
       "platformName": "Nintendo Switch",
       "platformShortname": "switch",
       "platformUniqueId": "switch",
-      "revisionNumber": 29
+      "revisionNumber": 31
     },
     {
       "filename": "NintendoVirtualBoy.json",
@@ -510,7 +510,7 @@
       "platformName": "Nintendo Wii",
       "platformShortname": "wii",
       "platformUniqueId": "wii",
-      "revisionNumber": 19
+      "revisionNumber": 21
     },
     {
       "filename": "NintendoWiiU.json",
@@ -524,7 +524,7 @@
       "platformName": "Nintendo WiiWare",
       "platformShortname": "wiiware",
       "platformUniqueId": "wiiware",
-      "revisionNumber": 11
+      "revisionNumber": 13
     },
     {
       "filename": "PICO8.json",
@@ -608,7 +608,7 @@
       "platformName": "Sega Dreamcast",
       "platformShortname": "dreamcast",
       "platformUniqueId": "dreamcast",
-      "revisionNumber": 13
+      "revisionNumber": 14
     },
     {
       "filename": "SegaGameGear.json",
@@ -650,7 +650,7 @@
       "platformName": "Sega Naomi",
       "platformShortname": "naomi",
       "platformUniqueId": "naomi",
-      "revisionNumber": 13
+      "revisionNumber": 14
     },
     {
       "filename": "SegaPico.json",
@@ -720,7 +720,7 @@
       "platformName": "Sony PlayStation",
       "platformShortname": "psx",
       "platformUniqueId": "psx",
-      "revisionNumber": 17
+      "revisionNumber": 18
     },
     {
       "filename": "SonyPlayStation2.json",
