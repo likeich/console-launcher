@@ -128,14 +128,14 @@
     "package_name": "app.gamenative",
     "display_name": "GameNative (Windows/Steam)",
     "publisher": "utkarshdalal",
-    "latest_version_name": "1.4.2",
-    "published_at": "2026-12-07T12:46:59Z",
+    "latest_version_name": "1.4.3",
+    "published_at": "2026-12-31T18:25:19Z",
     "sources": [
       {
         "type": "github_release",
         "repo": "utkarshdalal/GameNative",
         "asset_regex": "(?i)gamenative.*\\.apk",
-        "download_url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.4.2/gamenative-v1.4.2-legacy-xr.apk",
+        "download_url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.4.3/gamenative-v1.4.3-legacy-xr.apk",
         "abi": "arm64-v8a"
       }
     ]
@@ -627,30 +627,14 @@
     "package_name": "dev.eden.eden_emulator",
     "display_name": "Eden (Nintendo Switch)",
     "publisher": "eden-emu",
-    "latest_version_name": "0.2.1",
-    "published_at": "2026-06-01T19:57:41+02:00",
-    "sources": [
-      {
-        "type": "direct",
-        "download_url": "https://stable.eden-emu.dev/v0.2.1/Eden-Android-v0.2.1-standard.apk",
-        "abi": "arm64-v8a"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "eden-legacy",
     "package_name": "dev.legacy.eden_emulator",
     "display_name": "Eden Legacy (Nintendo Switch)",
     "publisher": "eden-emu",
-    "latest_version_name": "0.2.1",
-    "published_at": "2026-06-01T19:57:41+02:00",
-    "sources": [
-      {
-        "type": "direct",
-        "download_url": "https://stable.eden-emu.dev/v0.2.1/Eden-Android-v0.2.1-legacy.apk",
-        "abi": "arm64-v8a"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "aps3e",
